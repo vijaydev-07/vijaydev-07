@@ -1,5 +1,5 @@
-# 💫 About Me:
-💫 About Me: I'm a B.Sc. IT graduate with hands-on experience in full-stack development (React.js, Node.js) and QA/testing (manual testing, REST API testing with Postman, C#, SQL).<br>I enjoy building applications and equally enjoy breaking them to find bugs — currently strengthening my automation testing skills with Playwright.
+# About Me:
+About Me: I'm a B.Sc. IT graduate focused on backend development with hands-on experience in Node.js, Express.js, REST APIs, MongoDB, and JavaScript. I enjoy building backend applications, developing APIs, working with databases, and solving technical problems. Currently seeking an entry-level Junior Node.js Developer opportunity.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/vijayharijan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dinanathharijan4@gmail.com) 
 # 💻 Tech Stack:
